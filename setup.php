@@ -33,7 +33,7 @@
 
 
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
-define('PLUGIN_DELAINVENTORY_VERSION', '1.1.1');
+define('PLUGIN_DELAINVENTORY_VERSION', '1.1.2');
 
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
 define('PLUGIN_DELAINVENTORY_MIN_GLPI_VERSION', '12.0.0');
