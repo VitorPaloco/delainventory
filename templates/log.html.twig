@@ -82,7 +82,7 @@
   </div>
 </div>
 
-<script>
+<script nonce="{{ csp_nonce() }}">
   function registrarInventario() {
     const comment = prompt('{{ __("Enter the message", "delainventory")|e("js") }}');
 

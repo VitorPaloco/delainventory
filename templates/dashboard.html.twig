@@ -257,7 +257,7 @@
     }
 </style>
 
-<script>
+<script nonce="{{ csp_nonce() }}">
     window.addEventListener('load', function () {
         const inventoriesByDate = {{ inventories_by_date|json_encode|raw }};
         const chartElement = document.getElementById('inventories-over-time-chart');

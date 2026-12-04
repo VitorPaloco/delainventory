@@ -193,7 +193,7 @@
   </div>
 </form>
 
-<script>
+<script nonce="{{ csp_nonce() }}">
   document.addEventListener('DOMContentLoaded', function () {
     const button = document.getElementById('testPrinterConnection');
     const result = document.getElementById('connectionResult');
